@@ -1,0 +1,17 @@
+<h2>Beléptetés</h2>
+
+<form [formGroup]="loginForm" (ngSubmit)="login()">
+    <div>
+        <label for="username">Név</label>
+        <input type="text" name="username"
+        id="username" formControlName="username">
+    </div>
+    <div>
+        <label for="password">Jelszó</label>
+        <input type="text" name="password" 
+        id="password" formControlName="password">
+    </div>
+    <div>
+        <button type="submit">Bejelentkezés</button>
+    </div>
+</form>
